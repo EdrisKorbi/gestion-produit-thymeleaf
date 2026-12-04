@@ -1,0 +1,8 @@
+CREATE TABLE produits (
+    id BIGSERIAL PRIMARY KEY,
+    nom VARCHAR(255) NOT NULL,
+    prix DOUBLE PRECISION NOT NULL,
+    quantite INTEGER NOT NULL,
+    url_img VARCHAR(255),
+    en_promo BOOLEAN NOT NULL DEFAULT FALSE
+);
